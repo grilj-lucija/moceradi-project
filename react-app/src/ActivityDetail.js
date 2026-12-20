@@ -117,8 +117,8 @@ function ActivityDetail({ activity, session, onBack }) {
       <div className='card' style={{ padding: 0, overflow: 'hidden' }}>
         {points && points.length > 0 ? (
           <MapContainer style={{ height: '320px', width: '100%' }} center={points[0]} zoom={13} scrollWheelZoom={false}>
-            <TileLayer
-              url='https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
+            <TileLayer className='map-dark'
+              url='https://tile.openstreetmap.org/{z}/{x}/{y}.png'
               attribution='© OpenStreetMap, © CARTO'
             />
             <Polyline positions={points} pathOptions={{ color: '#00d4ff', weight: 4 }} />

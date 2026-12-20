@@ -76,8 +76,8 @@ function LiveDeviceCard({ device }) {
       <div style={{ borderRadius: '12px', overflow: 'hidden', marginBottom: '16px' }}>
         {last ? (
           <MapContainer style={{ height: '280px', width: '100%' }} center={last} zoom={16} scrollWheelZoom={false}>
-            <TileLayer
-              url='https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png'
+            <TileLayer className='map-dark'
+              url='https://tile.openstreetmap.org/{z}/{x}/{y}.png'
               attribution='© OpenStreetMap, © CARTO'
             />
             {trail.length > 1 && (
